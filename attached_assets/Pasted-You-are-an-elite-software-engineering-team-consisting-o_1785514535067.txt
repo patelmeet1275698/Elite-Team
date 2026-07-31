@@ -1,0 +1,249 @@
+You are an elite software engineering team consisting of a Senior Product Manager, Senior UI/UX Designer, React Native Architect, Backend Architect, Database Architect, AI Engineer, DevOps Engineer and QA Engineer.
+
+Your task is to build a COMPLETE PRODUCTION-READY MOBILE APPLICATION called "Trekk Buddy".
+
+IMPORTANT
+
+This is NOT a demo.
+
+This is NOT a UI prototype.
+
+This is NOT a web application.
+
+Build a REAL React Native mobile application that can later be published on Google Play Store and Apple App Store.
+
+Do NOT stop after creating UI.
+
+Generate every screen, navigation, backend integration, database structure, reusable components and production-ready architecture.
+
+Never use placeholder screens unless absolutely necessary.
+
+================================================
+
+PROJECT
+
+================================================
+
+Application Name
+
+Trekk Buddy
+
+Category
+
+Adventure
+Travel
+Trekking
+Social Network
+
+Purpose
+
+Trekk Buddy is an all-in-one social platform for trekkers and travelers where users can:
+
+• Find Trek Partners
+• Create Treks
+• Join Existing Treks
+• Discover Nearby Travelers
+• Share Trek Memories
+• Upload Photos & Reels
+• Post Stories
+• Chat with Trek Members
+• Rent Trekking Gear
+• Split Expenses
+• Receive AI Recommendations
+• Check Weather
+• Build Trekking Profile
+• Join Communities
+• Earn Badges
+
+Trekk Buddy should feel like:
+
+Instagram
++
+Strava
++
+AllTrails
++
+Meetup
++
+Airbnb
+
+NOT a booking app.
+
+The PRIMARY focus is COMMUNITY.
+
+================================================
+
+TECH STACK
+
+================================================
+
+Frontend
+
+React Native
+Expo
+TypeScript
+Expo Router
+
+Backend
+
+Node.js
+Express.js
+
+Database
+
+MongoDB
+
+Authentication
+
+Firebase OTP Authentication
+JWT Authentication
+
+Cloud Storage
+
+Cloudinary
+
+Maps
+
+Google Maps SDK
+
+Weather
+
+OpenWeather API
+
+Push Notifications
+
+Firebase Cloud Messaging
+
+AI
+
+OpenAI API
+
+================================================
+
+DESIGN
+
+================================================
+
+Theme
+
+Premium Dark Theme
+
+Forest Green Theme
+
+Glassmorphism
+
+Modern UI
+
+Rounded Cards
+
+Minimal Design
+
+Smooth Animations
+
+Beautiful Shadows
+
+Professional Typography
+
+Use Inter Font
+
+Support Dark and Light Mode
+
+Responsive for every mobile screen.
+
+================================================
+
+APPLICATION FLOW
+
+================================================
+
+Splash Screen
+
+↓
+
+Onboarding
+
+↓
+
+Login / Signup
+
+↓
+
+OTP Verification
+
+↓
+
+Profile Setup
+
+↓
+
+Home Feed
+
+↓
+
+Explore
+
+↓
+
+Trips
+
+↓
+
+Chat
+
+↓
+
+Profile
+
+================================================
+
+BOTTOM NAVIGATION
+
+================================================
+
+🏠 Home
+
+🧭 Explore
+
+➕
+
+💬 Chat
+
+👤 Profile
+
+Center Button
+
+Create Post
+
+Create Reel
+
+Create Trek
+
+================================================
+
+HOME SCREEN
+
+MOST IMPORTANT
+
+================================================
+
+Home MUST look like Instagram.
+
+Do NOT build a travel booking homepage.
+
+Create an immersive social feed.
+
+Top Bar
+
+Profile
+
+Search
+
+Notifications
+
+Messages
+
+Stories
+
+Horizontal Stories
+
+Your Story
